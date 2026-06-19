@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Legistar Endpoint Usage Checker</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="panel hero">
+        <h1>Legistar Endpoint Usage Checker</h1>
+        <p>
+          Pick the endpoints your user uses and get a report for what is used vs not used.
+          This app is configured for Nashville by default.
+        </p>
+      </section>
+
+      <section class="panel form-panel">
+        <form id="usage-form">
+          <label for="user-input">User / Client</label>
+          <input id="user-input" name="user" value="nashville" required />
+
+          <div class="endpoint-header">
+            <h2>Mapped Endpoints</h2>
+            <button type="button" id="toggle-all">Toggle All</button>
+          </div>
+
+          <div id="endpoint-grid" class="endpoint-grid"></div>
+
+          <button type="submit" class="submit-btn">Build Report</button>
+        </form>
+      </section>
+
+      <section class="panel results" id="results" hidden>
+        <h2>Usage Report</h2>
+        <p id="summary"></p>
+
+        <div class="columns">
+          <div>
+            <h3>Used Endpoints</h3>
+            <ul id="used-list"></ul>
+          </div>
+          <div>
+            <h3>Not Used Endpoints</h3>
+            <ul id="unused-list"></ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

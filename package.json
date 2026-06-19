@@ -1,0 +1,20 @@
+{
+  "name": "generic-node-server",
+  "version": "1.0.0",
+  "description": "Express app for tracking Legistar API endpoint usage",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "express",
+    "legistar",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
